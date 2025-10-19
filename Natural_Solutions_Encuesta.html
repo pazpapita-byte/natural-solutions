@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Natural Solutions LTDA</title>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+      margin: 0; padding: 0;
+      background: linear-gradient(135deg, #e6f4ea, #f8fff9);
+      color: #1f2937;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      text-align: center;
+      padding: 30px 0;
+    }
+    h1 {
+      font-size: 34px;
+      color: #14532d;
+      margin-bottom: 8px;
+    }
+    p.lead {
+      font-size: 18px;
+      color: #374151;
+      margin: 0 auto;
+      max-width: 700px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 18px rgba(16,185,129,0.12);
+      margin-top: 30px;
+    }
+    h2 {
+      color: #166534;
+      margin-bottom: 10px;
+    }
+    ul {
+      margin-left: 20px;
+      color: #374151;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: 600;
+    }
+    input[type=text], select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      border: 1px solid #a7f3d0;
+      border-radius: 6px;
+      background: #f0fdf4;
+    }
+    .btn {
+      display: inline-block;
+      background: #16a34a;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      margin-top: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .btn:hover {
+      background: #15803d;
+      transform: scale(1.03);
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px 0;
+      color: #6b7280;
+    }
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Natural Solutions LTDA</h1>
+      <p class="lead">Fertilizantes orgánicos y domésticos — cuidando tus plantas de forma natural y sostenible.</p>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>Nutrición natural para tus plantas</h2>
+        <p>Transformamos residuos naturales como cuncho de café, banano y cáscaras en fertilizantes orgánicos de alta calidad. Nuestros productos fortalecen las raíces, mejoran el crecimiento y promueven un ecosistema saludable en tu hogar.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1582281298056-5cdd3c7b3d2b?auto=format&fit=crop&w=800&q=80" alt="Persona plantando una planta">
+    </section>
+
+    <div class="card">
+      <h2>Productos</h2>
+      <ul>
+        <li><b>Fertilizante líquido de cuncho de café (240 ml)</b> — Aporta <b>Nitrógeno, Potasio y Calcio</b>. Ideal para <b>plantas de interior y hortalizas</b>.</li>
+        <li><b>LoonBoom en polvo (24 g)</b> — Aporta <b>Fósforo, Calcio y Magnesio</b>. Ideal para <b>orquídeas y suculentas</b>.</li>
+        <li><b>Fertilizante líquido de banana (240 ml)</b> — Aporta <b>Potasio, Fósforo y Zinc</b>. Ideal para <b>plantas con flores y frutales domésticos</b>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Encuesta rápida para usuarios domésticos</h2>
+      <form id="surveyForm">
+        <label>1) ¿Qué tipo de plantas tienes en tu hogar?</label>
+        <select id="tipoPlanta">
+          <option value="">Seleccione una opción</option>
+          <option>Orquídeas</option>
+          <option>Suculentas</option>
+          <option>Plantas aromáticas</option>
+          <option>Huerta casera</option>
+          <option>Otras</option>
+        </select>
+
+        <label>2) ¿Te gustaría versiones con aromas naturales (menta, café, hierbas)?</label>
+        <div>
+          <input type="radio" name="aromas" value="Sí"> Sí<br>
+          <input type="radio" name="aromas" value="No"> No<br>
+          <input type="radio" name="aromas" value="Tal vez"> Tal vez
+        </div>
+
+        <label>3) ¿Qué aspecto valoras más en un fertilizante doméstico?</label>
+        <div>
+          <input type="checkbox" name="aspecto" value="Aroma agradable"> Aroma agradable<br>
+          <input type="checkbox" name="aspecto" value="Resultados rápidos"> Resultados rápidos<br>
+          <input type="checkbox" name="aspecto" value="Precio accesible"> Precio accesible<br>
+          <input type="checkbox" name="aspecto" value="100% natural"> 100% natural
+        </div>
+
+        <button type="button" class="btn" onclick="enviarWhatsApp()">Enviar</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Contacto</h2>
+      <p><b>Teléfono:</b> +57 313 8603798</p>
+      <p><b>Correo:</b> naturalsolutions@gmail.com</p>
+      <p><b>Ubicación:</b> Bogotá, Colombia</p>
+    </div>
+
+    <footer>
+      © 2025 Natural Solutions LTDA — Fertilizantes Orgánicos
+    </footer>
+  </div>
+
+  <script>
+    function enviarWhatsApp() {
+      const planta = document.getElementById('tipoPlanta').value;
+      const aroma = document.querySelector('input[name="aromas"]:checked');
+      const aspectos = document.querySelectorAll('input[name="aspecto"]:checked');
+
+      const aromaSeleccionado = aroma ? aroma.value : "Sin respuesta";
+      const aspectosSeleccionados = Array.from(aspectos).map(a => a.value).join(', ') || "Sin respuesta";
+
+      const mensaje = `Encuesta Natural Solutions:%0A
+1) Tipo de planta: ${planta}%0A
+2) Aromas naturales: ${aromaSeleccionado}%0A
+3) Aspectos valorados: ${aspectosSeleccionados}`;
+
+      const telefono = "573138603798";
+      const url = `https://wa.me/${telefono}?text=${mensaje}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
